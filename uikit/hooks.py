@@ -25,7 +25,9 @@ app_license = "mit"
 # ------------------
 
 # include js, css files in header of desk.html
-# app_include_css = "/assets/uikit/css/uikit.css"
+app_include_css = [
+	"global.bundle.css",
+]
 # app_include_js = "/assets/uikit/js/uikit.js"
 
 # include js, css files in header of web template

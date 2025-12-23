@@ -1,0 +1,7 @@
+.grid-body .grid-row .static-area {
+    white-space: normal
+}
+
+.grid-body .grid-row .grid-static-col,.grid-body .grid-row .row-index, .grid-body .grid-row .row-check {
+    height: auto
+}
